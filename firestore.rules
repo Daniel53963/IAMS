@@ -1,0 +1,12 @@
+rules_version = '2';
+
+// IAMS reads and writes Firestore ONLY from the server (Firebase Admin SDK, which is not
+// affected by these rules). So browsers and phones get NO direct access at all.
+// This means even a leaked web config cannot be used to read student or face data.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
