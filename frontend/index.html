@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>IAMS - Sign in</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<main class="login-shell">
+  <div class="card login-card">
+    <h1 class="center">IAMS</h1>
+    <p class="center muted">Intelligent Attendance Management System<br>for universities, polytechnics and colleges</p>
+    <div id="msg"></div>
+    <form id="form" class="stack" novalidate>
+      <div><label for="email">Email</label><input id="email" type="email" autocomplete="username" required></div>
+      <div><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required></div>
+      <button class="btn btn-primary btn-block" type="submit" id="go">Sign in</button>
+    </form>
+    <p class="center small"><a href="#" id="forgot">First time here, or forgot your password?</a></p>
+    <p class="center muted small">Your institution creates your account. Use the link above to set your password.</p>
+  </div>
+</main>
+<div id="toasts" aria-live="polite"></div>
+<script src="/js/firebase-bundle.js"></script>
+<script src="/js/core.js"></script>
+<script src="/js/login.js"></script>
+</body>
+</html>
